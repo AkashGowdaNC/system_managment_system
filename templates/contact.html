@@ -1,0 +1,157 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <!-- Header Section -->
+        <div class="text-center mb-5 animate__animated animate__fadeInDown">
+            <h1 class="display-4 fw-bold mb-3">Get In Touch</h1>
+            <p class="lead text-muted">We're here to help and answer any questions you might have</p>
+        </div>
+
+        <!-- Contact Cards -->
+        <div class="row mb-5">
+            <div class="col-md-4 mb-4">
+                <div class="feature-card text-center h-100 animate__animated animate__fadeInLeft">
+                    <div class="card-body p-4">
+                        <div class="floating-icon mb-3">
+                            <i class="fas fa-map-marker-alt fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold">Our Location</h5>
+                        <p class="text-muted mb-0">123 Education Boulevard<br>Hassan, Karnataka 573201</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-card text-center h-100 animate__animated animate__fadeInUp">
+                    <div class="card-body p-4">
+                        <div class="floating-icon mb-3">
+                            <i class="fas fa-phone fa-2x text-success"></i>
+                        </div>
+                        <h5 class="fw-bold">Phone Number</h5>
+                        <p class="text-muted mb-2">+91 7892847073</p>
+                        <small class="text-muted">Mon-Fri: 9AM-6PM</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-card text-center h-100 animate__animated animate__fadeInRight">
+                    <div class="card-body p-4">
+                        <div class="floating-icon mb-3">
+                            <i class="fas fa-envelope fa-2x text-warning"></i>
+                        </div>
+                        <h5 class="fw-bold">Email Address</h5>
+                        <p class="text-muted mb-0">info@edumanage.edu<br>support@edumanage.edu</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Contact Information -->
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="feature-card h-100 animate__animated animate__fadeInLeft">
+                    <div class="card-body">
+                        <h4 class="fw-bold mb-4">
+                            <i class="fas fa-university me-2 text-primary"></i>
+                            Navkis College Of Engineering ,Hassan
+                        </h4>
+                        
+                        <div class="contact-info">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-clock text-primary me-3 fa-lg"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Office Hours</h6>
+                                    <p class="text-muted mb-0">
+                                        Monday - Friday: 8:00 AM - 6:00 PM<br>
+                                        Saturday: 9:00 AM - 2:00 PM<br>
+                                        Sunday: Closed
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-globe text-success me-3 fa-lg"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Website</h6>
+                                    <p class="text-muted mb-0">www.abcinstitute.edu</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="feature-card h-100 animate__animated animate__fadeInRight">
+                    <div class="card-body">
+                        <h4 class="fw-bold mb-4">
+                            <i class="fas fa-exclamation-triangle me-2 text-warning"></i>
+                            Emergency Contact
+                        </h4>
+                        
+                        <div class="alert alert-warning">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-phone-volume fa-2x me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1">24/7 Emergency Line</h6>
+                                    <p class="mb-1 fw-bold">+91 7892847073</p>
+                                    <small class="text-muted">For urgent matters outside office hours</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <h6 class="fw-bold mb-3">Quick Support</h6>
+                            <div class="d-grid gap-2">
+                                <a href="mailto:admissions@abcinstitute.edu" class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-user-graduate me-2"></i>Admissions
+                                </a>
+                                <a href="mailto:technical@abcinstitute.edu" class="btn btn-outline-success btn-sm">
+                                    <i class="fas fa-laptop-code me-2"></i>Technical Support
+                                </a>
+                                <a href="mailto:finance@abcinstitute.edu" class="btn btn-outline-info btn-sm">
+                                    <i class="fas fa-dollar-sign me-2"></i>Financial Aid
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Section -->
+        <div class="feature-card mt-4 animate__animated animate__fadeInUp">
+            <div class="card-body">
+                <h5 class="fw-bold mb-3">
+                    <i class="fas fa-map-marked-alt me-2 text-danger"></i>
+                    Find Us on Campus
+                </h5>
+                <div class="text-center p-4 bg-light rounded">
+                    <i class="fas fa-map fa-3x text-muted mb-3"></i>
+                    <p class="text-muted mb-0">Interactive campus map coming soon!</p>
+                    <small class="text-muted">Building A, Floor 2, Room 205 - Administration Office</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Animate contact cards on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.feature-card').forEach(card => {
+            observer.observe(card);
+        });
+    });
+</script>
+{% endblock %}

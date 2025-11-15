@@ -1,0 +1,21 @@
+student-management-system/
+├── core/                          # Main application
+│   ├── migrations/               # Database migrations
+│   ├── admin.py                  # Admin panel configuration
+│   ├── models.py                 # Database models
+│   ├── views.py                  # Application views
+│   ├── urls.py                   # URL routes
+│   └── forms.py                  # Student registration form
+├── templates/                    # HTML templates
+│   ├── base.html                # Base template
+│   ├── home.html                # Home page
+│   ├── contact.html             # Contact page
+│   └── register.html            # Registration page
+├── student_management_system/    # Project settings
+│   ├── settings.py              # Django settings
+│   └── urls.py                  # Project URLs
+├── static/                      # Static files (CSS, JS)
+├── db.sqlite3                   # Database file
+├── manage.py                    # Django management script
+├── setup_data.py                # Sample data script
+└── README.md                    # This file

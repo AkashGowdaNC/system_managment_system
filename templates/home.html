@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- Hero Section -->
+<!-- Hero Section -->
+<div class="hero-section animate__animated animate__fadeIn">
+    <div class="container">
+        <h1 class="display-4 animate__animated animate__fadeInDown">
+            Welcome to EduSmart Campus
+        </h1>
+        <p class="lead animate__animated animate__fadeInUp animate__delay-1s">
+            Revolutionizing educational institution management with cutting-edge technology and seamless user experience in Hassan.
+        </p>
+        <div class="mt-4">
+            <span class="floating-icon">
+                <i class="fas fa-chevron-down text-primary fa-2x"></i>
+            </span>
+        </div>
+    </div>
+</div>
+
+<!-- Statistics Section -->
+<div class="row mb-5">
+    <div class="col-md-4 mb-4">
+        <div class="stats-card text-center p-4">
+            <div class="floating-icon mb-3">
+                <i class="fas fa-users fa-3x text-white"></i>
+            </div>
+            <h2 class="display-4 fw-bold mb-2">{{ student_count }}</h2>
+            <h5 class="mb-0">Active Students</h5>
+            <small>Enrolled this semester</small>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="stats-card text-center p-4" style="background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);">
+            <div class="floating-icon mb-3">
+                <i class="fas fa-chalkboard-teacher fa-3x text-white"></i>
+            </div>
+            <h2 class="display-4 fw-bold mb-2">{{ teacher_count }}</h2>
+            <h5 class="mb-0">Expert Faculty</h5>
+            <small>Dedicated professionals</small>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="stats-card text-center p-4" style="background: linear-gradient(135deg, #f39c12 0%, #f1c40f 100%);">
+            <div class="floating-icon mb-3">
+                <i class="fas fa-book-open fa-3x text-white"></i>
+            </div>
+            <h2 class="display-4 fw-bold mb-2">{{ course_count }}</h2>
+            <h5 class="mb-0">Courses Offered</h5>
+            <small>Comprehensive curriculum</small>
+        </div>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="feature-card h-100">
+            <div class="card-body text-center">
+                <div class="pulse mb-3">
+                    <i class="fas fa-user-graduate fa-3x text-primary"></i>
+                </div>
+                <h4 class="card-title fw-bold mb-3">Student Registration</h4>
+                <p class="card-text mb-4">
+                    Streamlined registration process with instant course allocation and department assignment. 
+                    Join our vibrant academic community today.
+                </p>
+                <a href="{% url 'register' %}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-rocket me-2"></i>Get Started
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-4">
+        <div class="feature-card h-100">
+            <div class="card-body text-center">
+                <div class="pulse mb-3">
+                    <i class="fas fa-headset fa-3x text-success"></i>
+                </div>
+                <h4 class="card-title fw-bold mb-3">24/7 Support</h4>
+                <p class="card-text mb-4">
+                    Our dedicated support team is always ready to assist you with any queries or technical assistance you may need.
+                </p>
+                <a href="{% url 'contact' %}" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-phone me-2"></i>Contact Support
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Additional Info Section -->
+<div class="row mt-5">
+    <div class="col-12">
+        <div class="text-center">
+            <h3 class="fw-bold mb-4">Why Choose Our Platform?</h3>
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <div class="p-3">
+                        <i class="fas fa-bolt fa-2x text-warning mb-3"></i>
+                        <h6>Lightning Fast</h6>
+                        <small class="text-muted">Quick processing and response times</small>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="p-3">
+                        <i class="fas fa-shield-alt fa-2x text-success mb-3"></i>
+                        <h6>Secure & Safe</h6>
+                        <small class="text-muted">Enterprise-grade security</small>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="p-3">
+                        <i class="fas fa-mobile-alt fa-2x text-info mb-3"></i>
+                        <h6>Mobile Friendly</h6>
+                        <small class="text-muted">Works perfectly on all devices</small>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="p-3">
+                        <i class="fas fa-chart-line fa-2x text-primary mb-3"></i>
+                        <h6>Real-time Analytics</h6>
+                        <small class="text-muted">Live data and insights</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
